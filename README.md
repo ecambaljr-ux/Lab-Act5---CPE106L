@@ -1,6 +1,6 @@
 CambalJr._Erwin_labactivity5
 
-Lab Activity 4: Data Modeling and Introduction to SQL
+Lab Activity 5: Data Modeling and Introduction to SQL
 
 I have added the required files for our activity.
 lab5.py = The main Python script containing the database connection, table creation, and automated insertion/retrieval of three meaningful test cases using SQLite.
